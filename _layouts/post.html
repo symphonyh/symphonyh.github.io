@@ -79,16 +79,6 @@ layout: default
   </div>
 
   {%- comment -%}
-    出处行（2026-11-29 加，W1-d）：给人和索引系统看的，不是给模型看的。
-    版本号走 _config.yml 的 book_version，换版本不用改 52 次；
-    署名与站点 URL 复用 site.author / site.url。不想要就删这一块。
-  {%- endcomment -%}
-  {% if site.book_version %}
-    <p class="post-source">本文属于《漩涡之在》{{ site.book_version }} · 首发于
-      <a href="{{ site.url }}">{{ site.url | remove: 'https://' }}</a></p>
-  {% endif %}
-
-  {%- comment -%}
     标签行（2026-11-24 定）：知识图谱撤掉后，原「本文涉及概念」那一行随之删除。
     那一行原本承担两件事 —— 给概念一个入口、并把与概念重名的标签藏起来；
     现在两件都不做了，标签行回到最简单的形态：front matter 里写了几个就显示几个。
