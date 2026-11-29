@@ -78,19 +78,6 @@ blockquote {
   }
 }
 
-// [HILITE-FIX] 划词高亮：样式从 post.html 的内联 style 移到这里统一管理。
-// 浅色沿用原亮黄；深色下亮黄块刺眼，换成低饱和半透明。
-.text-hilite {
-  background-color: #fff3b0;
-  padding: 0 2px;
-}
-
-@media (prefers-color-scheme: dark) {
-  .text-hilite {
-    background-color: rgba(201, 167, 110, .35);
-  }
-}
-
 ul, ol {
   padding-left: calc(2 * var(--spacing));
   margin: var(--spacing) 0;
