@@ -16,7 +16,7 @@
 
 - 十九篇章节在线，已按 3.8 修订稿校订，与书稿逐章一致；
 - 三种读法：只有半小时（序章与第一章）、想看方法怎么落地（第二至第四章）、只要结论（第十六、十七章）；
-- 全本 PDF（3.7 版，259 页）在 [Zenodo](https://doi.org/10.5281/zenodo.23754111)，CC BY 4.0；
+- 全本 PDF（3.8 版，259 页）在 [Zenodo](https://doi.org/10.5281/zenodo.23754111)，CC BY 4.0；
 - 英文预印本 [*The Vortex of Being*](https://doi.org/10.5281/zenodo.23733500)，亦收入 PhilArchive。
 
 ### 书外的四条写作线
