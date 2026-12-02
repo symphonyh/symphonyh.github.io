@@ -20,10 +20,16 @@ git 看不到的——GitHub Pages 的构建还要几十秒。所以三件事必
 
 用法
 ----
-    python3 _tools/preflight.py          # 完整自检（要联网）
+    python3 _tools/preflight.py            # 自检（不联网取远端，快）
+    python3 _tools/preflight.py --fetch    # 额外 fetch 一次再比对（慢，SSH 不通时白等）
     python3 _tools/preflight.py --offline  # 只核仓库与索引，跳过线上抓取
 
 退出码 0 = 可以开工；1 = 先同步再说。
+
+2026-12-02 修：原来第 1 步无条件 `git fetch origin`，而 origin 是 SSH 且本机经常
+被 RST；`capture_output` 下 git 被杀后孙进程仍握着管道，父进程读不到 EOF，脚本
+会**无声挂死**（实测两次，200 秒/380 秒都没出结论）。现在默认不 fetch，要用
+`--fetch` 明说，且 fetch 走 `timeout` + DEVNULL，不再可能卡住。
 
 关于「顺序」：11-30 试过给每篇加 front matter `order`、把文末 prev/next 改成
 同分类按 order 取，最后没采用——跨板块那个箭头是时间序造成的，han 判定不值得
@@ -51,6 +57,21 @@ def run(args, timeout=120):
     return subprocess.run(
         args, cwd=ROOT, capture_output=True, text=True, timeout=timeout
     )
+
+
+def run_quiet(args, timeout=35):
+    """跑一条会产生输出、又可能卡住的命令：不捕获管道，返回 exit code。
+
+    捕获（PIPE）会在子进程被杀后仍等不到 EOF —— 孙进程（ssh、credential helper）
+    继承写端就会一直挂。这里 stdout/stderr 直接丢 DEVNULL。
+    """
+    try:
+        r = subprocess.run(args, cwd=ROOT, stdin=subprocess.DEVNULL,
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                           timeout=timeout)
+        return r.returncode
+    except subprocess.TimeoutExpired:
+        return 124
 
 
 def local_posts():
@@ -107,14 +128,25 @@ def essays_slugs():
 
 def main():
     offline = "--offline" in sys.argv
+    do_fetch = "--fetch" in sys.argv
     blocking = []
 
     # 1. 仓库
     print("[1] 仓库")
+    if do_fetch:
+        # 输出一律丢 DEVNULL：一旦捕获成管道，git 被 timeout 杀掉后 ssh 孙进程
+        # 还握着写端，read 永远等不到 EOF —— 脚本会挂死且不给任何提示。
+        rc = run_quiet(["timeout", "25", "git", "-c", "safe.directory=*",
+                        "fetch", "origin", "--quiet"], timeout=35)
+        if rc != 0:
+            print(f"    ! fetch 未成功（rc={rc}），下面用本地 origin/main 引用判断")
+    else:
+        print("    · 未联网核对远端（加 --fetch 才 fetch）")
     try:
-        run(GIT + ["fetch", "origin", "--quiet"], timeout=90)
         out = run(GIT + ["rev-list", "--left-right", "--count", "HEAD...origin/main"])
-        behind, ahead = (int(x) for x in out.stdout.split())
+        # --left-right 输出「只在 HEAD 的 / 只在 origin/main 的」= ahead / behind，
+        # 原来写反了：把本地没推的提交报成「本地落后，先 pull」。
+        ahead, behind = (int(x) for x in out.stdout.split())
         dirty = len(run(GIT + ["status", "--porcelain"]).stdout.strip().splitlines())
         if behind:
             blocking.append(f"本地落后 origin/main {behind} 个提交，先 git pull --ff-only")
@@ -126,6 +158,7 @@ def main():
     except Exception as exc:  # 网络、git 都可能失败
         print(f"    ! 取不到远端状态：{exc}")
         print("      （离线也能改，但先手工确认 git status -sb）")
+
 
     # 2. 线上
     local = local_posts()

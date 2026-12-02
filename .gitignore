@@ -9,3 +9,7 @@ node_modules/
 
 # 本地 Ruby 版本标记，不进仓库
 .ruby-version
+
+# Python 运行时缓存（_tools 下跑脚本会生成）
+__pycache__/
+*.pyc
