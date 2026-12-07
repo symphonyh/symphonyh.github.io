@@ -1,0 +1,20 @@
+{%- comment -%}
+  《无后果的世界》连载目录：平铺（序章＋十章＋尾声），没有“幕”结构，
+  所以不复用 book-toc.html（那份绑死在 _data/acts.yml 上）。
+
+  数据来源：每篇 front matter 用 `book: consequences` + `chapter: N`。
+  **不要用 `order`**——book-toc.html 里 `bookIntro = site.posts |
+  where: "order", 0 | first` 没有 book 过滤，新书序章一标 order:0
+  就会把 /vortex/ 的「序章」链接顶掉（2026-12-07 实测踩过一次）。
+
+  只渲染已发布的篇目：还没写的章节不会生成死链。
+{%- endcomment -%}
+{%- assign nowordList = site.posts | where: "book", "consequences" | sort: "chapter" -%}
+<div class="doc-acts">
+<p><strong>连载</strong> · 每日一篇，已发 {{ nowordList.size }} 篇</p>
+<ul>
+{%- for p in nowordList %}
+  <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+{%- endfor %}
+</ul>
+</div>

@@ -1,8 +1,8 @@
 ---
 layout: page
 page_class: about-page
-title: 关于《漩涡之在》
-description: 韩兴宇《漩涡之在》：存在不是实体，而是持续交换维持的动态过程。本页列出全书与英文预印本的书目信息、引用格式与作者信息。
+title: 关于
+description: 韩兴宇的两本书：《漩涡之在——一场哲学侦探的真相求索》与《无后果的世界——被豁免的智能》。本页列出两书与英文预印本的书目信息、DOI、引用格式与作者信息。
 permalink: /about/
 ---
 <figure class="about-figure">
@@ -15,6 +15,8 @@ permalink: /about/
   <p>存在不是实体，而是持续交换维持的动态过程。</p>
   <cite>——《漩涡之在》</cite>
 </div>
+
+<p class="about-lead">这里有两本书。一本问「存在是什么」，一本问「它出错时，损失落在谁那里」。</p>
 
 <p class="about-lead">《漩涡之在》并不试图颠覆绵延两千年的形而上学传统。恰恰相反，它要在历代前贤的肩膀上，完成一次面向现代的重构。</p>
 
@@ -37,6 +39,16 @@ permalink: /about/
       <p class="about-work-t"><a href="https://doi.org/10.5281/zenodo.23733500" target="_blank" rel="noopener"><em>The Vortex of Being: A Relational Ontology of Difference-Coupling</em></a></p>
       <p class="about-work-m">开放预印本 · Zenodo，CC BY 4.0</p>
       <p class="about-work-m"><a class="about-doi" href="https://doi.org/10.5281/zenodo.23733500" target="_blank" rel="noopener">doi.org/10.5281/zenodo.23733500</a> · 亦收入 <a href="https://philarchive.org/rec/HANTVO-12" target="_blank" rel="noopener">PhilArchive</a></p>
+    </div>
+  </div>
+
+  <div class="about-col-row">
+    <span class="about-col-k">新书</span>
+    <div class="about-col-v">
+      <p class="about-work-t"><a href="https://doi.org/10.5281/zenodo.24935608" target="_blank" rel="noopener"><em>A World Without Consequences: The Exempted Intelligence</em></a></p>
+      <p class="about-work-m">无后果的世界——被豁免的智能 · Xingyu Han · 2026 · 109 页</p>
+      <p class="about-work-m"><a class="about-doi" href="https://doi.org/10.5281/zenodo.24935608" target="_blank" rel="noopener">doi.org/10.5281/zenodo.24935608</a> · Zenodo，CC BY 4.0，打印版 PDF 全文</p>
+      <p class="about-work-m">条目另见 <a href="https://philarchive.org/rec/HANAWW-4" target="_blank" rel="noopener">PhilArchive</a>，附英文摘要与分类检索 · 在线连载见 <a href="{{ '/noword/' | relative_url }}">/noword/</a></p>
     </div>
   </div>
 
