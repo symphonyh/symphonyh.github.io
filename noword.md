@@ -13,6 +13,7 @@ permalink: /noword/
 <div class="vx-actions">
 <a class="vx-btn" href="https://doi.org/10.5281/zenodo.24935608" target="_blank" rel="noopener">全本 PDF　1.0 版 · 109 页</a>
 <a class="vx-btn vx-btn-quiet" href="https://philarchive.org/rec/HANAWW-4" target="_blank" rel="noopener">PhilArchive　条目</a>
+<a class="vx-btn vx-btn-quiet" href="https://www.ximalaya.com/album/134023334" target="_blank" rel="noopener">喜马拉雅　AI 朗读版</a>
 </div>
 
 ## 怎么读
