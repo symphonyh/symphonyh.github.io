@@ -45,9 +45,10 @@ permalink: /about/
   <div class="about-col-row">
     <span class="about-col-k">新书</span>
     <div class="about-col-v">
-      <p class="about-work-t"><a href="https://doi.org/10.5281/zenodo.24935608" target="_blank" rel="noopener"><em>A World Without Consequences: The Exempted Intelligence</em></a></p>
-      <p class="about-work-m">无后果的世界——被豁免的智能 · Xingyu Han · 2026 · 109 页</p>
-      <p class="about-work-m"><a class="about-doi" href="https://doi.org/10.5281/zenodo.24935608" target="_blank" rel="noopener">doi.org/10.5281/zenodo.24935608</a> · Zenodo，CC BY 4.0，打印版 PDF 全文</p>
+      <p class="about-work-t"><a href="https://doi.org/10.5281/zenodo.24935608" target="_blank" rel="noopener">无后果的世界——被豁免的智能</a></p>
+      <p class="about-work-m"><em>A World Without Consequences: The Exempted Intelligence</em></p>
+      <p class="about-work-m">Xingyu Han · 2026 · 109 页 · Zenodo，CC BY 4.0，打印版 PDF 全文</p>
+      <p class="about-work-m"><a class="about-doi" href="https://doi.org/10.5281/zenodo.24935608" target="_blank" rel="noopener">doi.org/10.5281/zenodo.24935608</a></p>
       <p class="about-work-m">条目另见 <a href="https://philarchive.org/rec/HANAWW-4" target="_blank" rel="noopener">PhilArchive</a>，附英文摘要与分类检索 · 在线连载见 <a href="{{ '/noword/' | relative_url }}">/noword/</a></p>
     </div>
   </div>

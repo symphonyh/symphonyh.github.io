@@ -1,7 +1,7 @@
 ---
 layout: page
 page_class: vortex-page
-title: 无后果的世界
+title: 无后果的世界——被豁免的智能
 description: 《无后果的世界——被豁免的智能》全书入口：连载目录与三种读法，1.0 版全本 PDF（109 页）在 Zenodo 免费下载。
 permalink: /noword/
 ---
