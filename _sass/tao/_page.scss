@@ -74,15 +74,25 @@ a.post-tag {
 // page_class: about-page 作用域，不污染全站 .page-title。
 // 回退：git checkout 3095a4c -- _sass/tao/_page.scss about.md
 
-// 扉页式标题：比全站标题小一档、字距略开、居中。
-// 全站那条在 _sass/override/_apply.scss（clamp 上限 2.5em），这里用两级选择器压过它。
+// 扉页式标题（2026-10-31）→ 2026-12-09 改为**不显示**：
+// 「关于」只有两个字，居中悬在题图上方，既空又与导航的 About 高亮重复；
+// 页面靠题图 + 题词开场更顺。h1 仍留在 DOM 里（读屏 / 搜索引擎照读），只做视觉隐藏。
+// 回退：把这段换回原规则（margin 0 0 1.9em；font-size clamp(1.6em,3.1vw,1.92em)；居中）。
 .about-page .page-title {
-  margin: 0 0 1.9em;
-  font-size: clamp(1.6em, 3.1vw, 1.92em);
-  line-height: 1.28;
-  letter-spacing: .012em;
-  text-align: center;
-  color: var(--body-color-dark);
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+// 标题不占位后补一点顶部留白，免得题图贴着页头
+.about-page {
+  padding-top: .6em;
 }
 
 .page-content {
