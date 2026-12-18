@@ -26,6 +26,10 @@ permalink: /noword/
 <a class="vx-btn vx-btn-quiet" href="https://www.ximalaya.com/album/134023334" target="_blank" rel="noopener">喜马拉雅　AI 朗读版</a>
 </div>
 
+## 配套工具
+
+<p class="vx-read"><strong>部署位置诊断表</strong>　十个问题，先定位，再迁移；把你的情况整理成一份可直接交给大模型的诊断 prompt。<a href="{{ '/noword/diagnosis/' | relative_url }}">打开诊断工具</a>。</p>
+
 ## 怎么读
 
 <p class="vx-read"><strong>只有一刻钟</strong>　读<a href="{% post_url 2026-12-18-序章 %}">序章</a>：那台机器关掉之后，视频没了地方放、算力花了就花了、半年里所有人的时间都沉在里面——没有一样落在它头上。追这一笔账，就能看出整本书在问什么。</p>
