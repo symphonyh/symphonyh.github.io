@@ -29,7 +29,7 @@
 </ul>
 {%- assign nowordAppendix = nowordList | where: "part", 6 -%}
 {%- if nowordAppendix.size > 0 %}
-<p><strong>附录</strong> · 图解</p>
+<p><strong>附录</strong> · 图解与诊断表</p>
 <ul>
 {%- for p in nowordAppendix %}
   <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
