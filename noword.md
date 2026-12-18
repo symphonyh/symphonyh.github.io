@@ -38,4 +38,4 @@ permalink: /noword/
 
 {% include book-toc-noword.html %}
 
-<p class="vx-read">在线版没有页码，核对请以 PDF 为准。2.0 版全书 13 篇已全部上线。</p>
+<p class="vx-read">在线版没有页码，核对请以 PDF 为准。2.0 版正文 13 篇与附录 1 篇已全部上线。</p>

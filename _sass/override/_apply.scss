@@ -616,3 +616,217 @@ a {
 .nowrap {
   white-space: nowrap;
 }
+
+
+/* ---------- 12 附录图解（.vx-map，2026-12-18） ----------
+   附录《三个条件、三问与里面》的版式图：两张面板 + 一张 markdown 表 + 底注。
+   不打图片：卡片与表是 HTML/markdown，只有「自持—亏损—自指—里面」那条回路
+   是内联 SVG（椭圆 + 三条箭头线）。配色走变量（蓝=条件、橙=问、绿=里面），
+   深色模式另给一套暗底值；两块面板上下叠；窄屏 SVG 在自身容器里横滑。
+   回退：删掉本段，图退化为顺序排版（文字仍可读）。 */
+.post-content .vx-map {
+  --mx-cond-bg: #e9f1f8;
+  --mx-cond-line: #9db9d2;
+  --mx-cond-ink: #1e4464;
+  --mx-ask-bg: #fbefe0;
+  --mx-ask-line: #dfa877;
+  --mx-ask-ink: #7a4114;
+  --mx-inside-bg: #e8f2e5;
+  --mx-inside-line: #93b797;
+  --mx-inside-ink: #2c5535;
+  --mx-edge: #3d6d93;
+  --mx-panel-bg: #ffffff;
+  --mx-panel-line: rgba(0, 0, 0, .13);
+  margin: 1.7em 0 1.9em;
+}
+
+/* 正文栏只有 600px：两栏并排每栏只剩 293px，右栏的问答卡会被挤成两三行；
+   改成上下两块（各占满 600px），与原图 1080px 宽的左右两栏信息量一致。 */
+.post-content .vx-map-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.post-content .vx-map-panel {
+  min-width: 0;   /* grid 子项默认 min-width:auto，SVG 会把列撑破 */
+  margin: 0;
+  padding: 13px 15px 12px;
+  border: 1px solid var(--mx-panel-line);
+  border-radius: 14px;
+  background: var(--mx-panel-bg);
+}
+
+.post-content .vx-map-h {
+  margin: 0 0 2px;
+  font-weight: 700;
+  font-size: 1.02em;
+  line-height: 1.4;
+  letter-spacing: .01em;
+}
+
+.post-content .vx-map-cond .vx-map-h { color: var(--mx-cond-ink); }
+.post-content .vx-map-ask .vx-map-h { color: var(--mx-ask-ink); }
+
+.post-content .vx-map-sub {
+  margin: 0 0 10px;
+  font-size: .78em;
+  line-height: 1.55;
+  color: var(--body-color-light);
+}
+
+.post-content .vx-map-note {
+  margin: 10px 0 0;
+  font-size: .8em;
+  line-height: 1.65;
+  color: var(--body-color-light);
+}
+
+.post-content .vx-map-flow {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+}
+
+.post-content .vx-map-flow svg {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  height: auto;   /* 手机 328px 宽时等比缩到 0.75×，不再横滑 */
+  margin: 0 auto;
+}
+
+.post-content .vx-map svg text { font-family: inherit; }
+
+.post-content .vx-map .mx-card rect {
+  fill: var(--mx-cond-bg);
+  stroke: var(--mx-cond-line);
+  stroke-width: 1.4;
+}
+
+.post-content .vx-map .mx-t {
+  font-size: 19px;
+  font-weight: 700;
+  fill: var(--mx-cond-ink);
+  text-anchor: middle;
+}
+
+.post-content .vx-map .mx-s {
+  font-size: 13.5px;
+  fill: var(--mx-cond-ink);
+  text-anchor: middle;
+}
+
+.post-content .vx-map .mx-inside-oval {
+  fill: var(--mx-inside-bg);
+  stroke: var(--mx-inside-line);
+  stroke-width: 1.4;
+}
+
+.post-content .vx-map .mx-inside-t {
+  font-size: 18px;
+  font-weight: 700;
+  fill: var(--mx-inside-ink);
+  text-anchor: middle;
+}
+
+.post-content .vx-map .mx-inside-s {
+  font-size: 13px;
+  fill: var(--mx-inside-ink);
+  text-anchor: middle;
+}
+
+.post-content .vx-map .mx-edge {
+  stroke: var(--mx-edge);
+  stroke-width: 1.6;
+  fill: none;
+}
+
+.post-content .vx-map .mx-ah { fill: var(--mx-edge); }
+
+.post-content .vx-map-asks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.post-content .vx-map-askitem {
+  margin: 0;
+  padding: 8px 12px 9px;
+  border: 1px solid var(--mx-ask-line);
+  border-radius: 10px;
+  background: var(--mx-ask-bg);
+}
+
+.post-content .vx-map-askitem.vx-map-inside {
+  border-color: var(--mx-inside-line);
+  background: var(--mx-inside-bg);
+}
+
+.post-content .vx-map-q {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 1px;
+  font-weight: 700;
+  font-size: .93em;
+  line-height: 1.5;
+  color: var(--mx-ask-ink);
+}
+
+.post-content .vx-map-inside .vx-map-q { color: var(--mx-inside-ink); }
+
+.post-content .vx-map-src {
+  flex: none;
+  font-weight: 400;
+  font-size: .78em;
+  color: var(--body-color-light);
+}
+
+.post-content .vx-map-d {
+  margin: 0;
+  font-size: .8em;
+  line-height: 1.6;
+  color: var(--body-color);
+}
+
+.post-content .vx-map figcaption {
+  margin-top: 10px;
+  text-align: center;
+  font-size: .8em;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--body-color-light);
+  text-wrap: balance;
+}
+
+/* 手机端四列表格会被压成每列 60–90px，「条件①·问①」断成三行：
+   给表定一个下限宽度，交给 post.html 的 TABLE-FIT 外层横向滚。 */
+@media (max-width: 680px) {
+  /* 包之前与 TABLE-FIT 包进 .table-scroll 之后各写一条：换掉兄弟关系后规则会失效 */
+  .post-content .vx-map-caption + table,
+  .post-content .vx-map-caption + .table-scroll > table { min-width: 540px; }
+}
+
+.post-content .vx-map-foot p {
+  margin: .45em 0;
+  font-size: .9em;
+  line-height: 1.72;
+}
+
+@media (prefers-color-scheme: dark) {
+  .post-content .vx-map {
+    --mx-cond-bg: rgba(104, 152, 194, .18);
+    --mx-cond-line: rgba(134, 180, 219, .55);
+    --mx-cond-ink: #cfe3f5;
+    --mx-ask-bg: rgba(203, 128, 62, .16);
+    --mx-ask-line: rgba(224, 160, 100, .5);
+    --mx-ask-ink: #f2d8bb;
+    --mx-inside-bg: rgba(104, 158, 112, .18);
+    --mx-inside-line: rgba(132, 186, 140, .55);
+    --mx-inside-ink: #cfe6d4;
+    --mx-edge: #7fa9cd;
+    --mx-panel-bg: #202225;
+    --mx-panel-line: rgba(255, 255, 255, .14);
+  }
+}

@@ -11,7 +11,7 @@
 {%- assign nowordList = site.posts | where: "book", "consequences" | sort: "chapter" -%}
 {%- assign nowordIntro = nowordList | where: "part", 0 | first -%}
 <div class="doc-acts">
-<p><strong>连载</strong> · 2.0 版全书 {{ nowordList.size }} 篇</p>
+<p><strong>连载</strong> · 2.0 版全书 {{ nowordList.size }} 篇（含附录）</p>
 <p><strong>序章</strong> · <a href="{{ nowordIntro.url | relative_url }}">{{ nowordIntro.title | remove_first: "序章：" }}</a></p>
 {%- for a in site.data.noword_parts %}
 <p><strong>{{ a.label }}</strong> · {{ a.title }}</p>
@@ -27,4 +27,13 @@
   <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
 {%- endif %}{%- endfor %}
 </ul>
+{%- assign nowordAppendix = nowordList | where: "part", 6 -%}
+{%- if nowordAppendix.size > 0 %}
+<p><strong>附录</strong> · 图解</p>
+<ul>
+{%- for p in nowordAppendix %}
+  <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+{%- endfor %}
+</ul>
+{%- endif %}
 </div>
