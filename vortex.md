@@ -2,19 +2,21 @@
 layout: page
 page_class: vortex-page
 title: 漩涡之在
-description: 《漩涡之在——一场哲学侦探的真相求索》全书入口：十九篇在线章节的目录、三种不同深度的读法，以及 3.8 版全本 PDF 的下载。
+description: 《漩涡之在——一场哲学侦探的真相求索》全书入口：十九篇 3.8 版在线章节的目录、三种不同深度的读法，以及 3.17 版全本 PDF 的下载。
 permalink: /vortex/
 ---
 
 <p class="vx-epigraph">存在不是实体，而是持续交换维持的动态过程。</p>
 
-<p class="vx-lead">全书借一个侦探故事的骨架，把「存在」重写成一种关系动力学：从实体论的失败开始，经由关系优先、涌现、上行与下行因果，一路推到物理、生命、意识、社会与语言。下面是十九篇在线章节，以及三种不同深度的读法。在线版没有页码，核对请以 PDF 为准；下载的 PDF 是 Zenodo 收录的 3.8 版。</p>
+<p class="vx-lead">全书借一个侦探故事的骨架，把「存在」重写成一种关系动力学：从实体论的失败开始，经由关系优先、涌现、上行与下行因果，一路推到物理、生命、意识、社会与语言。下面是十九篇在线章节，以及三种不同深度的读法。在线章节停在 3.8 版，没有页码；下载的 PDF 是 Zenodo 收录的 3.17 版，核对与引用请以 PDF 为准。</p>
 
 <div class="vx-actions">
-<a class="vx-btn" href="https://doi.org/10.5281/zenodo.23754111" target="_blank" rel="noopener">全本 PDF　3.8 版 · 259 页</a>
+<a class="vx-btn" href="https://doi.org/10.5281/zenodo.23754111" target="_blank" rel="noopener">全本 PDF　3.17 版 · 270 页</a>
 <a class="vx-btn vx-btn-quiet" href="{% post_url 2026-07-14-导读 %}">先读导读　五步推演</a>
 <a class="vx-btn vx-btn-quiet" href="https://www.ximalaya.com/album/131567510" target="_blank" rel="noopener">喜马拉雅　AI 朗读版</a>
 </div>
+
+<p class="vx-note"><strong>在线版与 PDF 的差别</strong>　本站在线章节仍是 3.8 版（2026-11-30 校订）的十九篇，喜马拉雅 AI 朗读版也停在 3.8 版；此后书稿继续修订到 3.17 版，没有回写到线上。两版不只在语言层面有增补和同长度改写，章节结构也有调整：3.8 版的十七章在 3.17 版中变为十八章，原「关系及两个基本属性——信息与生成」一章分出「关系的定义——可识别的差异耦合事件」独立成章，其后章号顺次后移；「关系及两个基本属性」改为「关系的两个基本属性」，「伪漩涡」的诊断改为「病态漩涡」的诊断。脚注仍为 134 条。两版的章号不能一一对应，页码与引文核对一律以 3.17 版 PDF 为准。</p>
 
 ## 怎么读
 

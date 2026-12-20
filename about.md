@@ -20,14 +20,14 @@ permalink: /about/
 
 <p class="about-lead">《漩涡之在》并不试图颠覆绵延两千年的形而上学传统。恰恰相反，它要在历代前贤的肩膀上，完成一次面向现代的重构。</p>
 
-<p class="about-note"><strong>想读了</strong>：全书入口在<a href="{{ '/vortex/' | relative_url }}">《漩涡之在》</a>——十九篇在线目录，三种不同深度的读法（半小时、方法落地、只要结论），3.8 修订稿的在线正文与 3.8 版全本 PDF 也在那里。先要一个整体印象，可读<a href="{{ '/漩涡之在/2026/07/14/导读.html' | relative_url }}">导读</a>：五步推演，末尾附推荐阅读路线图。</p>
+<p class="about-note"><strong>想读了</strong>：全书入口在<a href="{{ '/vortex/' | relative_url }}">《漩涡之在》</a>——十九篇 3.8 版在线章节的目录，三种不同深度的读法（半小时、方法落地、只要结论）；最新全本 PDF 为 3.17 版（270 页）。在线正文与喜马拉雅朗读版仍停在 3.8 版，章节编号与文字已有差异，引用与页码请以 3.17 版 PDF 为准。先要一个整体印象，可读<a href="{{ '/漩涡之在/2026/07/14/导读.html' | relative_url }}">导读</a>：五步推演，末尾附推荐阅读路线图。</p>
 
 <div class="about-colophon">
   <div class="about-col-row">
     <span class="about-col-k">全书</span>
     <div class="about-col-v">
       <p class="about-work-t"><a href="https://doi.org/10.5281/zenodo.23754111" target="_blank" rel="noopener">漩涡之在——一场哲学侦探的真相求索</a></p>
-      <p class="about-work-m">Xingyu Han · 2026 · 259 页</p>
+      <p class="about-work-m">Xingyu Han · 2026 · 3.17 版 · 270 页</p>
       <p class="about-work-m"><a class="about-doi" href="https://doi.org/10.5281/zenodo.23754111" target="_blank" rel="noopener">doi.org/10.5281/zenodo.23754111</a> · Zenodo，CC BY 4.0，打印版 PDF 全文</p>
       <p class="about-work-m">条目另见 <a href="https://philarchive.org/rec/JPMUEI" target="_blank" rel="noopener">PhilArchive</a>，附英文摘要与 PhilPapers 分类检索</p>
     </div>
@@ -47,7 +47,7 @@ permalink: /about/
     <div class="about-col-v">
       <p class="about-work-t"><a href="https://doi.org/10.5281/zenodo.24935608" target="_blank" rel="noopener">无后果的世界——被豁免的智能</a></p>
       <p class="about-work-m"><em>A World Without Consequences: The Exempted Intelligence</em></p>
-      <p class="about-work-m">Xingyu Han · 2026 · 109 页 · Zenodo，CC BY 4.0，打印版 PDF 全文</p>
+      <p class="about-work-m">Xingyu Han · 2026 · 2.0 版 · 105 页 · Zenodo，CC BY 4.0，打印版 PDF 全文</p>
       <p class="about-work-m"><a class="about-doi" href="https://doi.org/10.5281/zenodo.24935608" target="_blank" rel="noopener">doi.org/10.5281/zenodo.24935608</a></p>
       <p class="about-work-m">条目另见 <a href="https://philarchive.org/rec/HANAWW-4" target="_blank" rel="noopener">PhilArchive</a>，附英文摘要与分类检索 · 在线连载见 <a href="{{ '/noword/' | relative_url }}">/noword/</a></p>
     </div>
@@ -56,8 +56,8 @@ permalink: /about/
   <div class="about-col-row">
     <span class="about-col-k">引用</span>
     <div class="about-col-v about-refs">
-      <p><span class="about-ref-k">GB/T 7714</span>韩兴宇. 漩涡之在——一场哲学侦探的真相求索[M/OL]. 3.8 版. 日内瓦: Zenodo, 2026. https://doi.org/10.5281/zenodo.23754111.</p>
-      <p><span class="about-ref-k">Chicago</span>Han, Xingyu. 漩涡之在——一场哲学侦探的真相求索. Version 3.8. Geneva: Zenodo, 2026. https://doi.org/10.5281/zenodo.23754111.</p>
+      <p><span class="about-ref-k">GB/T 7714</span>韩兴宇. 漩涡之在——一场哲学侦探的真相求索[M/OL]. 3.17 版. 日内瓦: Zenodo, 2026. https://doi.org/10.5281/zenodo.23754111.</p>
+      <p><span class="about-ref-k">Chicago</span>Han, Xingyu. 漩涡之在——一场哲学侦探的真相求索. Version 3.17. Geneva: Zenodo, 2026. https://doi.org/10.5281/zenodo.23754111.</p>
       <p><span class="about-ref-k">English</span>Han, Xingyu. “The Vortex of Being: A Relational Ontology of Difference-Coupling.” Preprint, Zenodo, 2026. https://doi.org/10.5281/zenodo.23733500.</p>
     </div>
   </div>
