@@ -47,7 +47,8 @@ permalink: /about/
     <div class="about-col-v">
       <p class="about-work-t"><a href="https://doi.org/10.5281/zenodo.24935608" target="_blank" rel="noopener">无后果的世界——被豁免的智能</a></p>
       <p class="about-work-m"><em>A World Without Consequences: The Exempted Intelligence</em></p>
-      <p class="about-work-m">Xingyu Han · 2026 · 2.0 版 · 105 页 · Zenodo，CC BY 4.0，打印版 PDF 全文</p>
+      <p class="about-work-m">Xingyu Han · 2026 · 2.1 版 · 107 页 · Zenodo，CC BY 4.0，打印版 PDF 全文</p>
+      <p class="about-work-m">2.1 版补入六段正文，并将〈部署位置诊断表〉收入书末附录；在线连载仍停在 2.0 版，未随书稿更新。引用与页码请以 2.1 版 PDF 为准。</p>
       <p class="about-work-m"><a class="about-doi" href="https://doi.org/10.5281/zenodo.24935608" target="_blank" rel="noopener">doi.org/10.5281/zenodo.24935608</a></p>
       <p class="about-work-m">条目另见 <a href="https://philarchive.org/rec/HANAWW-4" target="_blank" rel="noopener">PhilArchive</a>，附英文摘要与分类检索 · 在线连载见 <a href="{{ '/noword/' | relative_url }}">/noword/</a></p>
     </div>

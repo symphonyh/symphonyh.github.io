@@ -2,7 +2,7 @@
 layout: page
 page_class: vortex-page
 title: 无后果的世界——被豁免的智能
-description: 《无后果的世界——被豁免的智能》全书入口：2.0 版连载目录与读法，全本 PDF（105 页）在 Zenodo 免费下载。
+description: 《无后果的世界——被豁免的智能》全书入口：2.0 版连载目录与读法，最新全本 PDF 为 2.1 版（107 页），在 Zenodo 免费下载。
 permalink: /noword/
 ---
 
@@ -21,7 +21,7 @@ permalink: /noword/
 <p class="vx-lead">全书四部分十章，约五万字，读完大概两个小时。第一部分从一层细胞膜讲起：自持、亏、痛、因果、未来，是碳基自下而上长出来的那条路；第二部分停在两条路的交汇点——自指，把正在用的规则拿下来，当成对象看；第三部分把尺子转向硅基——一场没有事件的排练、输得起的六种样子、谁在替它付账；第四部分落在合流：代价趋零的世界不会睁眼，以及共生——不是双方都过得好，是双方都不许僵化。</p>
 
 <div class="vx-actions">
-<a class="vx-btn" href="https://doi.org/10.5281/zenodo.24935608" target="_blank" rel="noopener">全本 PDF　2.0 版 · 105 页</a>
+<a class="vx-btn" href="https://doi.org/10.5281/zenodo.24935608" target="_blank" rel="noopener">全本 PDF　2.1 版 · 107 页</a>
 <a class="vx-btn vx-btn-quiet" href="https://philarchive.org/rec/HANAWW-4" target="_blank" rel="noopener">PhilArchive　条目</a>
 <a class="vx-btn vx-btn-quiet" href="https://www.ximalaya.com/album/134023334" target="_blank" rel="noopener">喜马拉雅　AI 朗读版</a>
 </div>
@@ -38,4 +38,4 @@ permalink: /noword/
 
 {% include book-toc-noword.html %}
 
-<p class="vx-read">在线版没有页码，核对请以 PDF 为准。2.0 版正文 13 篇与附录 2 篇已全部上线。</p>
+<p class="vx-read">在线版没有页码，仍是标为 2.0 版的正文 13 篇与附录 2 篇，喜马拉雅 AI 朗读版也保持原样。最新全本 PDF 为 2.1 版（107 页）：补入六段正文，并将〈部署位置诊断表〉收入书末附录。核对与引用请以 2.1 版 PDF 为准。</p>
