@@ -79,28 +79,36 @@ layout: default
   </div>
 
   {%- comment -%}
-    标签行（2026-11-24 定）：知识图谱撤掉后，原「本文涉及概念」那一行随之删除。
-    那一行原本承担两件事 —— 给概念一个入口、并把与概念重名的标签藏起来；
-    现在两件都不做了，标签行回到最简单的形态：front matter 里写了几个就显示几个。
-
-    因此当初被去重隐藏的题材标签（关系、僵化、动态平衡……）会重新出现，
-    标签行比 11-08 之后变长。这是预期结果，不是回归。
-
-    想按题材再精简，正确做法是去改文章 front matter 的 tags，
-    不要在模板里再加一层隐藏逻辑 —— 隐藏过的标签在站内只能靠 /tags/ 找到，
-    读者看得见的那一行和实际归类就对不上了。
+    标签行（2026-12-25 定）：只显示全站 ≥2 篇共用的标签。
+    标签是导航词，不是关键词：只出现一次的词留在 front matter 里但不显示，
+    等第二篇文章也用到它时自动出现。数据侧（front matter）已按这条清理过一遍，
+    这里的过滤是兜底，给以后的新词用。
+    /tags/ 页用同一条门槛（_includes/archive-by-tagories.html 的 min_count=2），
+    所以文章里不会出现链向 /tags/ 空锚点的标签。
   {%- endcomment -%}
   {% if page.tags.size > 0 %}
+    {%- assign visible_tags = 0 -%}
+    {%- for tag in page.tags -%}
+      {%- assign tag_posts = site.tags[tag] -%}
+      {%- if tag_posts.size > 1 -%}
+        {%- assign visible_tags = visible_tags | plus: 1 -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- if visible_tags > 0 -%}
     <nav class="post-meta post-meta-bottom">
       {% for tag in page.tags %}
+        {%- assign tag_posts = site.tags[tag] -%}
+        {%- if tag_posts.size > 1 -%}
         {% assign slugified_tag = tag | slugify %}
         {% if site.tags_path %}
           <a class="post-tag" href="{{ site.tags_path | relative_url }}#{{ slugified_tag }}">#{{ slugified_tag }}</a>
         {% else %}
           <span>#{{ slugified_tag }}</span>
         {% endif %}
+        {%- endif -%}
       {% endfor %}
     </nav>
+    {%- endif -%}
   {% endif %}
 </article>
 

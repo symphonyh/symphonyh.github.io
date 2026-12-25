@@ -14,8 +14,13 @@
   {%- endif -%}
 {%- endfor -%}
 
+{%- assign min_count = 1 -%}
+{%- if page.type == 'tags' -%}
+  {%- assign min_count = 2 -%}
+{%- endif -%}
+
 <ul class="taxonomies">
-  {%- for i in (1..max_count) reversed -%}
+  {%- for i in (min_count..max_count) reversed -%}
     {%- for taxonomy in taxonomies -%}
       {%- assign taxonomy_name = taxonomy[0] -%}
       {%- assign slugified_taxonomy_name = taxonomy_name | slugify -%}
@@ -39,7 +44,7 @@
   {%- endfor -%}
 </ul>
 
-{%- for i in (1..max_count) reversed -%}
+{%- for i in (min_count..max_count) reversed -%}
   {%- for taxonomy in taxonomies -%}
     {%- assign taxonomy_name = taxonomy[0] -%}
     {%- assign slugified_taxonomy_name = taxonomy_name | slugify -%}
